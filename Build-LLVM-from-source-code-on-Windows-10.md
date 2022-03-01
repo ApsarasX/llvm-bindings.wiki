@@ -26,7 +26,7 @@ First, you need to download [llvm-13.0.1.src.tar.xz](https://github.com/llvm/llv
 
 Then, execute the following command to build LLVM.
 
-```powershell
+```shell
 # enter the source directory
 cd C:\Users\dev\llvm-13.0.1.src
 
@@ -49,6 +49,6 @@ Finally, after compilation, the built LLVM will be located on `C:\Users\dev\llvm
 
 Execute the following command to specify the LLVM cmake directory for `cmake-js`.
 
-```powershell
+```shell
 npm config set cmake_LLVM_DIR C:\Users\dev\llvm-13.0.1.src\build\lib\cmake\llvm
 ```
