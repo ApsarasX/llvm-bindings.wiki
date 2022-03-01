@@ -16,9 +16,15 @@ You can refer to [https://docs.microsoft.com/en-us/visualstudio/install/install-
 
 Please be sure to choose the **Desktop development with C++** workload, otherwise you will not be able to build LLVM.
 
-### 2. CMake
+### 2. Other Prerequisites
 
-You can download the package [cmake-3.23.0-rc2-windows-x86_64.msi](https://github.com/Kitware/CMake/releases/download/v3.23.0-rc2/cmake-3.23.0-rc2-windows-x86_64.msi) to install, or execute the command `choco install cmake` to install.
+- CMake
+- Python
+- Git
+
+Please install the latest version of these software as much as possible.
+
+In addition, you may need to configure environment variables for them to ensure that they can be used directly in the terminal.
 
 ## Build
 
