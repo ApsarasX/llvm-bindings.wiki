@@ -45,10 +45,3 @@ cmake --build .
 
 Finally, after compilation, the built LLVM will be located on `C:\Users\dev\llvm-13.0.1.src\build`.
 
-## Note
-
-Execute the following command to specify the LLVM cmake directory for `cmake-js`.
-
-```shell
-npm config set cmake_LLVM_DIR C:\Users\dev\llvm-13.0.1.src\build\lib\cmake\llvm
-```
