@@ -4,11 +4,11 @@ You may have installed LLVM by installing the package [`LLVM-13.0.1-win64.exe`](
 
 But LLVM installed in these ways is not a complete LLVM, missing many library files and cmake files.
 
-It's recommended to install LLVM by building from sources.
+It's recommended to install LLVM by building from source code.
 
 ## Preparation
 
-You need to install some tools before building LLVM sources.
+You need to install some tools before building LLVM source code.
 
 ### 1. Visual Studio
 
