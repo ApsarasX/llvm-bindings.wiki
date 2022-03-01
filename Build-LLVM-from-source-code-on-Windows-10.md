@@ -37,11 +37,10 @@ mkdir build
 cd build
 
 # configure projects by cmake
-cmake -Thost=x64 -DCMAKE_BUILD_TYPE=Release -DLLVM_TARGETS_TO_BUILD=X86 -DLLVM_INCLUDE_TESTS=OFF ..
+cmake -Thost=x64 -DLLVM_TARGETS_TO_BUILD=X86 -DLLVM_INCLUDE_TESTS=OFF ..
 
 # start building
-cmake --build .
+cmake --build . --config Release
 ```
 
 Finally, after compilation, the built LLVM will be located on `C:\Users\dev\llvm-13.0.1.src\build`.
-
